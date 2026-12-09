@@ -10,7 +10,7 @@ UX va xulq-atvor psixologiyasi qoidalari: Growth.Design'ning 106 prinsipi va 52 
 
 ## O'rnatish (Claude Code)
 ```powershell
-git clone https://github.com/huzayfatokhtamurod-debug/ux-psychology-skill "$env:USERPROFILE\.claude\skills\ux-psychology"
+git clone https://github.com/huzayfatokhtamurod/ux-psychology-skill "$env:USERPROFILE\.claude\skills\ux-psychology"
 ```
 Loyiha uchun: `<loyiha>\.claude\skills\ux-psychology` ga clone qiling.
 
