@@ -17,3 +17,20 @@ claude plugin marketplace add huzayfatokhtamurod/ux-psychology-skill
 claude plugin install ux-psychology@ux-psychology-marketplace
 ```
 Chaqirish: o'zi ishga tushadi yoki `/ux-psychology:ux-review`, `/ux-psychology:ux-copy`, `/ux-psychology:ux-flows`.
+
+## O'zgartirish kiritish
+Claude o'rnatilgan nusxani (`~/.claude/plugins/cache/...`) ishlatadi, bu papkani emas. O'zgarish ko'rinishi uchun:
+1. Fayllarni tahrirlang.
+2. `.claude-plugin/plugin.json` dagi `version` ni oshiring (masalan 2.1.0 → 2.1.1). Oshirilmasa, yangilanish kelmaydi.
+3. Yuklang va yangilang:
+```powershell
+git add -A; git commit -m "update"; git push
+claude plugin marketplace update ux-psychology-marketplace
+claude plugin update ux-psychology@ux-psychology-marketplace
+```
+4. Claude'ni qayta ishga tushiring.
+
+Yuklamasdan sinash: `claude --plugin-dir "$env:USERPROFILE\.claude\ux-psychology-plugin"`.
+
+## O'xshash skillar bilan to'qnashuv
+`design:ux-copy`, `ui-design-review:review` kabi skillar ham o'rnatilgan bo'lsa, Claude ulardan birini tanlab qolishi mumkin. Aniq shu plugin kerak bo'lsa, `/ux-psychology:...` bilan chaqiring.

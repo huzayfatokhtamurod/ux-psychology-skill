@@ -1,11 +1,11 @@
 ---
 name: ux-flows
-description: Designs a new user flow (onboarding, signup, permission requests, paywall/trial, upgrade, checkout, cancellation, notifications/retention) for the user's product using UX-psychology rules and real case studies, returning a step-by-step flow with screen content. Use when the user asks to design, plan or build such a flow or feature, not to review an existing one.
+description: Designs or builds NEW UI with Growth.Design UX-psychology rules and dark-pattern checks — a single screen, landing page or form, or a multi-step flow (onboarding, signup, permission requests, paywall/trial, upgrade, checkout, cancellation, notification/retention) — returning screen content or a step-by-step flow, then implementing it if asked. Use when the user asks to make, build, design or plan new UI ("landing qil", "signup ekrani yasa", "onboarding loyihala"). For an existing screen use ux-review; for wording only use ux-copy.
 ---
 
 # UX flows
 
-Maqsad: shu mahsulot uchun qadam-baqadam oqim, har qadam uchun ekran mazmuni.
+Maqsad: shu mahsulot uchun yangi ekran yoki qadam-baqadam oqim, har ekran uchun aniq mazmun.
 
 ## 1. Kontekst
 Loyihadan aniqlang (bo'lmasa ko'pi bilan 2 savol):
@@ -26,14 +26,15 @@ Yo'llar shu skill papkasiga nisbatan:
 - Chiqish/orqaga yo'l har qadamda; dark pattern yo'q.
 
 ## 4. Javob formati
-```
-**Oqim:** <nomi> — maqsad: <o'lchov>
+Oddiy markdown'da yozing (kod blokiga o'ramang):
+
+**Oqim:** nomi — maqsad: o'lchov
 
 | # | Ekran | Asosiy matn / CTA | Nega shunday |
 |---|---|---|---|
-| 1 | ... | "..." / [..] | <prinsip, 5–8 so'z> |
+| 1 | ekran nomi | "sarlavha" / [tugma] | prinsip, 5–8 so'z |
 
-**O'lchash:** <1–2 metrika va A/B test g'oyasi>
-**Xavf:** <1 jumla, bo'lsa>
-```
-Ko'pi bilan 8 qadam. Uzun nazariy izoh yo'q. Foydalanuvchi "qur" desa — oqimni kodda amalga oshiring.
+**O'lchash:** 1–2 metrika va A/B test g'oyasi
+**Xavf:** 1 jumla, bo'lsa
+
+Ko'pi bilan 8 qadam. Bitta ekran so'ralsa — jadval o'rniga shu ekranning bo'limlari (yuqoridan pastga) va har biri uchun matn/CTA. Uzun nazariy izoh yo'q. Foydalanuvchi "qur" desa — oqimni kodda amalga oshiring.

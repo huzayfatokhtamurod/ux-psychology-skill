@@ -1,6 +1,6 @@
 ---
 name: ux-copy
-description: Writes or rewrites UI text (buttons, headings, empty states, errors, permission prompts, paywall, cancel and notification copy) using UX-psychology rules, returning before/after text ready to paste. Use when the user asks to write, improve or check interface wording, microcopy, CTA or notification text ("matnni yaxshila", "tugma matni", "bildirishnoma matni").
+description: Writes or rewrites UI TEXT ONLY (buttons, headings, empty states, errors, permission prompts, paywall, cancel and notification copy) with Growth.Design UX-psychology rules and confirmshaming checks, returning a before/after table ready to paste. Use when the request is about wording, microcopy, CTA or notification text ("matnni yaxshila", "tugma matni", "bildirishnoma matni"). For layout or flow problems use ux-review or ux-flows.
 ---
 
 # UX copy

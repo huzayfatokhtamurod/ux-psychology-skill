@@ -1,6 +1,6 @@
 ---
 name: ux-review
-description: Reviews an existing screen, page, flow or UI code against UX-psychology rules (Growth.Design) and returns the few changes that matter most for this product, each with a ready fix. Use when the user asks to check, review, audit or critique a screen, flow, onboarding, paywall, checkout, form or notification ("UX tekshir", "bu ekran qanday", "nima yaxshilash kerak").
+description: Reviews an EXISTING screen, page, flow or UI code against Growth.Design UX-psychology rules and dark-pattern checks, returning the 3-5 changes that matter most for this product, each with a ready fix. Use when the user asks to check, review, audit or critique existing UI — layout, flow, onboarding, paywall, checkout, form ("UX tekshir", "bu ekran qanday", "nima yaxshilash kerak"). For wording only use ux-copy; for new UI use ux-flows.
 ---
 
 # UX review
@@ -28,17 +28,14 @@ Yo'llar shu skill papkasiga nisbatan:
 - Ko'pi bilan **5 ta**. Qolganini yozmang (so'ralsa beriladi).
 
 ## 4. Javob formati
-```
-**Xulosa:** <1 jumla: ekranning eng katta muammosi>
+Oddiy markdown'da yozing (kod blokiga o'ramang), shu tartibda:
 
-1. **<Muammo — aniq element>**
-   Tuzatish: <tayyor yechim: yangi matn, kod o'zgarishi yoki joylashuv>
-   _Nega: <prinsip nomi> — <5–10 so'z>_
-
-2. ...
-
-Dark pattern: yo'q | <nomi va qayerda>
-```
+- **Xulosa:** 1 jumla — ekranning eng katta muammosi.
+- Raqamlangan 3–5 band, har biri:
+  - qalin sarlavha: muammo va aniq element;
+  - "Tuzatish:" — tayyor yechim (yangi matn, kod o'zgarishi yoki joylashuv);
+  - kursivda "Nega:" — prinsip nomi va 5–10 so'z.
+- Oxirgi qator: "Dark pattern: yo'q" yoki nomi va qayerda.
 - Tuzatish **tayyor** bo'lsin: matn bo'lsa — yangi matnni yozing; kod bo'lsa — o'zgarishni ko'rsating.
 - Case study nomi va statistika faqat foydalanuvchi so'rasa.
 - Foydalanuvchi "tuzat" desa — o'zgarishlarni kodga o'zi kiriting.
