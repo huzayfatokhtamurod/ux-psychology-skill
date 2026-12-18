@@ -1,0 +1,12 @@
+{
+  "name": "ux-psychology-marketplace",
+  "description": "Private UX psychology plugin",
+  "owner": { "name": "huzayfatokhtamurod" },
+  "plugins": [
+    {
+      "name": "ux-psychology",
+      "source": "./",
+      "description": "UX psychology skills: ux-review, ux-copy, ux-flows"
+    }
+  ]
+}

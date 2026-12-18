@@ -1,18 +1,19 @@
-# ux-psychology (Claude skill)
+# ux-psychology (Claude Code plugin)
 
-UX va xulq-atvor psixologiyasi qoidalari: Growth.Design'ning 106 prinsipi va 52 case study'si asosida.
+Growth.Design'ning 106 prinsipi va 52 case study'si asosida 3 ta skill:
 
-## Tuzilishi
-- `SKILL.md` — 46 asosiy qoida, dark pattern ro'yxati, mavzu bo'yicha case'lar
-- `references/lessons.md` — 52 case study'dan qoidalar va anti-pattern'lar
-- `references/principles-106.md` — 106 prinsip (indeks + 45 tasi batafsil)
-- `case-studies/` — asl case study matnlari (Growth.Design, mualliflik huquqi ularniki — ochiq ulashmang)
+| Skill | Qachon | Natija |
+|---|---|---|
+| `ux-review` | Mavjud ekran/oqimni tekshirish | 3–5 ta eng muhim muammo, har biriga tayyor tuzatish |
+| `ux-copy` | UI matni yozish/yaxshilash | "Hozir → Yangi" jadvali |
+| `ux-flows` | Yangi oqim loyihalash (onboarding, paywall, checkout...) | Qadamlar jadvali + o'lchov |
 
-## O'rnatish (Claude Code)
-```powershell
-git clone https://github.com/huzayfatokhtamurod/ux-psychology-skill "$env:USERPROFILE\.claude\skills\ux-psychology"
+Umumiy bilim bazasi: `knowledge/` (core-rules, lessons, principles-106, case-studies).
+`knowledge/case-studies/` — Growth.Design matni, mualliflik huquqi ularniki: ochiq ulashmang.
+
+## O'rnatish
 ```
-Loyiha uchun: `<loyiha>\.claude\skills\ux-psychology` ga clone qiling.
-
-## Ishlatish
-Onboarding, paywall, checkout, forma, bildirishnoma, UI matni ustida ishlaganda o'zi ishga tushadi yoki `/ux-psychology`.
+claude plugin marketplace add huzayfatokhtamurod/ux-psychology-skill
+claude plugin install ux-psychology@ux-psychology-marketplace
+```
+Chaqirish: o'zi ishga tushadi yoki `/ux-psychology:ux-review`, `/ux-psychology:ux-copy`, `/ux-psychology:ux-flows`.
