@@ -1,9 +1,9 @@
 ---
-name: ux-flows
+name: ux-design
 description: Designs or builds NEW UI — a screen, landing page, form or multi-step flow (onboarding, signup, permissions, paywall/trial, checkout, cancellation) — with Growth.Design UX-psychology rules and dark-pattern checks. Use for "landing qil", "signup ekrani yasa", "onboarding loyihala". Not for reviewing existing UI (ux-review).
 ---
 
-# UX flows
+# UX design
 
 Avval `../../knowledge/core-rules.md` dagi "Skillar uchun umumiy tartib"ga amal qiling (yo'l shu skill papkasiga nisbatan). Qo'shimcha kontekst: oqim nimani o'lchaydi (activation, trial→to'lov, churn...) va platforma. "Mavzu bo'yicha case'lar"dan mos 2–3 case'ni o'qing; "Dark pattern ro'yxati"dagi hech narsa ishlatilmasin.
 

@@ -1,6 +1,6 @@
 # 52 ta case study'dan qoidalar
 
-Har bo'limda: mavzu teglari, qoidalar, anti-pattern'lar. To'liq matn: case-studies/<slug>.md
+Har bo'limda: mavzu teglari, qoidalar, anti-pattern'lar. Asl matn: https://growth.design/case-studies/<slug>
 
 ## Mundarija
 - 5-product-onboarding-mistakes-to-avoid — Onboardingdagi 5 o'ldiruvchi xato

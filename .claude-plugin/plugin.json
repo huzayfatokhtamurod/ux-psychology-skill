@@ -1,6 +1,5 @@
 {
   "name": "ux-psychology",
-  "version": "2.2.0",
-  "description": "Growth.Design UX-psychology skills: ux-review (existing UI), ux-copy (UI text), ux-flows (new UI)",
+  "description": "Growth.Design UX-psychology skills: ux-review (existing UI), ux-copy (UI text), ux-design (new UI)",
   "author": { "name": "huzayfatokhtamurod" }
 }

@@ -6,19 +6,18 @@ Growth.Design UX psixologiyasi asosida 3 ta skill:
 |---|---|---|
 | `ux-review` | Mavjud ekran/oqimni tekshirish | 3–5 ta eng muhim muammo, har biriga tayyor tuzatish |
 | `ux-copy` | UI matni yozish/yaxshilash | "Hozir → Yangi" jadvali |
-| `ux-flows` | Yangi ekran yoki oqim (landing, forma, onboarding, paywall, checkout...) | Ekran/qadamlar jadvali + o'lchov |
+| `ux-design` | Yangi ekran yoki oqim (landing, forma, onboarding, paywall, checkout...) | Ekran/qadamlar jadvali + o'lchov |
 
 Skillar uchun umumiy tartib (kontekst, bilimni o'qish, javob qoidalari): `knowledge/core-rules.md` boshida.
 
-Umumiy bilim bazasi: `knowledge/` (core-rules, lessons, principles-106, case-studies).
-`knowledge/case-studies/` — Growth.Design matni, mualliflik huquqi ularniki: ochiq ulashmang.
+Umumiy bilim bazasi: `knowledge/` (core-rules, lessons, principles-106). Asl case study matnlari pluginga kirmaydi (mualliflik huquqi Growth.Design'niki); havola: `https://growth.design/case-studies/<slug>`.
 
 ## O'rnatish
 ```
 claude plugin marketplace add huzayfatokhtamurod/ux-psychology-skill
 claude plugin install ux-psychology@ux-psychology-marketplace
 ```
-Chaqirish: o'zi ishga tushadi yoki `/ux-psychology:ux-review`, `/ux-psychology:ux-copy`, `/ux-psychology:ux-flows`.
+Chaqirish: o'zi ishga tushadi yoki `/ux-psychology:ux-review`, `/ux-psychology:ux-copy`, `/ux-psychology:ux-design`.
 
 ## O'zgartirish kiritish
 Claude o'rnatilgan nusxani (`~/.claude/plugins/cache/...`) ishlatadi, bu papkani emas. O'zgarish ko'rinishi uchun:

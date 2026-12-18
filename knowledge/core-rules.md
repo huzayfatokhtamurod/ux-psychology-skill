@@ -10,7 +10,7 @@ Manba: Growth.Design. Qavs ichida prinsip nomi.
 - Bu fayl: faqat vazifaga tegishli `###` bo'limlar, "Dark pattern ro'yxati" va "Mavzu bo'yicha case'lar".
 - `lessons.md`: mos 2–3 case — `Grep "^### <slug>" -A 20`. Faylni to'liq o'qimang.
 - `principles-106.md`: faqat prinsip nomi bo'yicha Grep. To'liq o'qimang.
-- `case-studies/<slug>.md`: faqat foydalanuvchi manba yoki aniq raqam so'rasa.
+- Asl case study: faqat foydalanuvchi manba yoki aniq raqam so'rasa — `https://growth.design/case-studies/<slug>` havolasini bering.
 
 **Javob.** Prinsip nomi qisqa izohda; case nomi va statistika faqat so'ralsa. Dark pattern topilsa — ayting. Foydalanuvchi "tuzat / qo'y / qur" desa — o'zgarishni kodga o'zingiz kiriting.
 
