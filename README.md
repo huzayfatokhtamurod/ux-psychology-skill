@@ -21,15 +21,14 @@ Chaqirish: o'zi ishga tushadi yoki `/ux-psychology:ux-review`, `/ux-psychology:u
 
 ## O'zgartirish kiritish
 Claude o'rnatilgan nusxani (`~/.claude/plugins/cache/...`) ishlatadi, bu papkani emas. O'zgarish ko'rinishi uchun:
-1. Fayllarni tahrirlang.
-2. `.claude-plugin/plugin.json` dagi `version` ni oshiring. Oshirilmasa, yangilanish kelmaydi.
-3. Yuklang va yangilang:
+1. Fayllarni tahrirlang. Versiya raqami yo'q: har commit yangi versiya hisoblanadi.
+2. Yuklang va yangilang:
 ```powershell
 git add -A; git commit -m "update"; git push
 claude plugin marketplace update ux-psychology-marketplace
 claude plugin update ux-psychology@ux-psychology-marketplace
 ```
-4. Claude'ni qayta ishga tushiring.
+3. Claude'ni qayta ishga tushiring.
 
 Yuklamasdan sinash: `claude --plugin-dir "$env:USERPROFILE\.claude\ux-psychology-plugin"`.
 Boshqa plugin'ning o'xshash skilli tanlanib qolsa: `/ux-psychology:<skill>` bilan chaqiring.
