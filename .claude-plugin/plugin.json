@@ -1,6 +1,6 @@
 {
   "name": "ux-psychology",
-  "version": "2.1.0",
-  "description": "UX psychology skills (Growth.Design 106 principles + 52 case studies): ux-review, ux-copy, ux-flows",
+  "version": "2.2.0",
+  "description": "Growth.Design UX-psychology skills: ux-review (existing UI), ux-copy (UI text), ux-flows (new UI)",
   "author": { "name": "huzayfatokhtamurod" }
 }

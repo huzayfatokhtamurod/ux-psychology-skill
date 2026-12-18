@@ -1,6 +1,20 @@
-# Asosiy UX qoidalari (42 ta)
+# Asosiy UX qoidalari
 
-Manba: Growth.Design. Qavs ichida prinsip nomi. Batafsil: `lessons.md` (case bo'yicha), `principles-106.md` (prinsiplar).
+Manba: Growth.Design. Qavs ichida prinsip nomi.
+
+## Skillar uchun umumiy tartib
+
+**Kontekst.** Loyiha fayllaridan (README, sahifa kodi, mavjud matnlar) yoki suhbatdan aniqlang: mahsulot va foydalanuvchi, ekran/oqim maqsadi, interfeys tili va ohangi. Aniqlab bo'lmasa — bitta savol bering, keyin davom eting.
+
+**Bilimni o'qish** (hammasi shu papkada):
+- Bu fayl: faqat vazifaga tegishli `###` bo'limlar, "Dark pattern ro'yxati" va "Mavzu bo'yicha case'lar".
+- `lessons.md`: mos 2–3 case — `Grep "^### <slug>" -A 20`. Faylni to'liq o'qimang.
+- `principles-106.md`: faqat prinsip nomi bo'yicha Grep. To'liq o'qimang.
+- `case-studies/<slug>.md`: faqat foydalanuvchi manba yoki aniq raqam so'rasa.
+
+**Javob.** Prinsip nomi qisqa izohda; case nomi va statistika faqat so'ralsa. Dark pattern topilsa — ayting. Foydalanuvchi "tuzat / qo'y / qur" desa — o'zgarishni kodga o'zingiz kiriting.
+
+## Qoidalar
 
 ### Qiymat va ketma-ketlik
 1. **Avval qiymat, keyin so'rov.** Ro'yxatdan o'tish, ruxsat, to'lov, do'st taklif qilish — Aha-momentdan keyin (Reciprocity, Aha! moment).
@@ -19,7 +33,7 @@ Manba: Growth.Design. Qavs ichida prinsip nomi. Batafsil: `lessons.md` (case bo'
 12. Bo'sh ekran qoldirmang: onboarding yoki bo'sh holatdan keyin birinchi aniq qadamni ko'rsating (Spark Effect).
 
 ### Matn
-13. Aniq > aqlli. "Nima" emas, "nima uchun/nima foyda" deb yozing (Framing).
+13. Aniq > aqlli. "Nima" emas, "nima uchun/nima foyda" deb yozing (Framing). Tugma = fe'l + natija ("Bepul boshlash", "OK" emas); har so'z o'z joyini oqlasin.
 14. Ruxsat so'rovida aniq nima kelishini ayting; mavhum "foydali bildirishnomalar" emas.
 15. Salbiy so'zlarni ijobiy ramkaga o'giring ("Past sifat" → "Trafik tejash").
 16. Algoritm emas, odam nomidan gapiring; mavhum guruh emas, bitta aniq odam (Singularity Effect).

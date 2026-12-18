@@ -5,8 +5,7 @@
   "plugins": [
     {
       "name": "ux-psychology",
-      "source": "./",
-      "description": "UX psychology skills: ux-review, ux-copy, ux-flows"
+      "source": "./"
     }
   ]
 }
